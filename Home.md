@@ -6,7 +6,7 @@ Here you can see the following guidelines for Android build and deploying the bu
     1.1 [Flashing Android on SD Card](https://github.com/ADLINK/imx8mp_android/blob/Android-13/README.md#41-sd-boot)<br/>
     1.2 [Flashing Android on eMMC](https://github.com/ADLINK/imx8mp_android/blob/Android-13/README.md#42-emmc-boot)<br/><br/>
 
-2. [Building Android11 for LEC-IMX8MM](https://github.com/ADLINK/imx8mp_android/blob/Android11/INSTALL.md)<br/>
+2. [Building Android11 for LEC-IMX8MP](https://github.com/ADLINK/imx8mp_android/blob/Android11/INSTALL.md)<br/>
     2.1 [Flashing Android on SD Card](https://github.com/ADLINK/imx8mp_android/blob/Android11/README.md#flashing-the-image-and-booting)<br/>
     2.2 [Flashing Android on eMMC](https://github.com/ADLINK/imx8mp_android/blob/Android11/README.md#412-emmc-installation-procedure)<br/><br/>
 
