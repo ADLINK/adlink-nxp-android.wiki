@@ -1,7 +1,7 @@
 # Welcome to the ADLINK NXP  Android Wiki!
 
 Here you can see the following guidelines for Android build and deploying the built Android image based on your device.
-1. [Building Android15 for LEC-IMX8MP](https://github.com/ADLINK/adlink-nxp-android/blob/Android-15/Documentation/lec-imx95/INSTALL.md)<br/>
+1. [Building Android15 for LEC-IMX95](https://github.com/ADLINK/adlink-nxp-android/blob/Android-15/Documentation/lec-imx95/INSTALL.md)<br/>
     1.1 [Flashing Android on SD Card](https://github.com/ADLINK/adlink-nxp-android/blob/Android-15/Documentation/lec-imx95/README.md#41-sd-boot)<br/>
     1.2 [Flashing Android on eMMC](https://github.com/ADLINK/adlink-nxp-android/blob/Android-15/Documentation/lec-imx95/README.md#42-emmc-boot)<br/><br/>
 
